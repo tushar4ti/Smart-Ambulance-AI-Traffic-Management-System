@@ -1,0 +1,6 @@
+{
+  "name": "SA-ATMS Dhaka",
+  "description": "Smart Ambulance AI Traffic Management System with CCTV-only multi-ambulance preemption and zero-collision Dhaka intersection simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
