@@ -1,4 +1,5 @@
 import { ArrowRight, Play } from 'lucide-react';
+import heroIntersectionImg from '../assets/images/hero_dhaka_intersection_1798174363610.jpg';
 
 interface HeroSectionProps {
   onOpenSimulator: () => void;
@@ -47,7 +48,7 @@ export function HeroSection({ onOpenSimulator, onJumpTheater }: HeroSectionProps
           <div className="lg:col-span-7 flex">
             <div className="relative w-full overflow-hidden rounded-xl border border-slate-400/18 bg-[#0D1420] min-h-[280px] lg:min-h-[390px]">
               <img
-                src="/src/assets/images/hero_dhaka_intersection_1798174363610.jpg"
+                src={heroIntersectionImg}
                 alt="3D architectural view of a futuristic smart four-way Dhaka intersection with overhead CCTV gantries and an illuminated emerald emergency corridor"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"
